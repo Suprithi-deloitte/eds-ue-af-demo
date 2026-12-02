@@ -1,0 +1,5 @@
+mountpoints:
+  /:
+  url: https://author-p8661-e624335.adobeaemcloud.com/bin/franklin.delivery/suprithi-deloitte/eds-ue-af-demo/main
+  type: "markup"
+  suffix: ".html"
